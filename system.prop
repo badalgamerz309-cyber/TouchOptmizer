@@ -1,19 +1,18 @@
-# Smooth Touch Optimizer v2.0.0 — Made by nfc_badal
+# Smooth Touch Optimizer v3.0.0 — Made by nfc_badal
 # Applied systemlessly via Magisk resetprop (requires root).
+# NOTE: Removed legacy windowsmgr.max_events_per_sec=60 so 90Hz/120Hz+
+# displays are never throttled on older or modern Android versions.
 
-# Cap input event queue pressure for weaker CPUs
-windowsmgr.max_events_per_sec=60
-
-# Reduce SurfaceFlinger frame latch latency where supported
+# Reduce frame latch wait where supported by SurfaceFlinger
 debug.sf.latch_unsignaled=1
 debug.sf.hw=1
 debug.egl.hw=1
 
-# Smoother fling velocity curve on low-end panels
-ro.min.fling_velocity=8000
-ro.max.fling_velocity=12000
+# Balanced fling curve for fluid iOS-like scroll momentum
+ro.min.fling_velocity=6000
+ro.max.fling_velocity=14000
 
-# Disable unnecessary kernel/debug tracing overhead
+# Disable unnecessary debug & profiler tracing overhead
 debug.atrace.tags.enableflags=0
 profiler.force_disable_err_rpt=1
 profiler.force_disable_ulog=1

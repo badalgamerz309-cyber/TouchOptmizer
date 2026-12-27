@@ -1,0 +1,8 @@
+PROFILE=balanced
+ANIM_SCALE=0.75
+VM_TUNE=1
+IO_TUNE=1
+CPU_GOV=1
+SF_PRIO=balanced
+UI_THEME=auto
+UI_ACCENT=blue
