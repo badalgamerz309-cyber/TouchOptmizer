@@ -1,0 +1,20 @@
+# Smooth Touch Optimizer — Made by nfc_badal
+# Safe properties applied systemlessly by Magisk resetprop.
+# Automatically reverted when the module is disabled or removed.
+
+# Cap max UI input events per second so low-end CPUs aren't flooded
+windowsmgr.max_events_per_sec=60
+
+# Reduce frame latch wait when supported by SurfaceFlinger
+debug.sf.latch_unsignaled=1
+
+# Balanced fling scrolling speed for smoother low-end lists
+ro.min.fling_velocity=8000
+ro.max.fling_velocity=12000
+
+# Enable hardware-accelerated UI rendering (safe on modern Android)
+debug.sf.hw=1
+debug.egl.hw=1
+
+# Optional (uncomment only if you want to test on older Android 8-10):
+# persist.sys.scrollingcache=3

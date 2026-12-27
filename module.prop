@@ -1,0 +1,6 @@
+id=smooth_touch_optimizer
+name=Smooth Touch Optimizer (Low-End)
+version=v1.0.0
+versionCode=1
+author=nfc_badal
+description=Made by nfc_badal. Reduces touch event queue pressure and UI animation overhead to improve scrolling and touch smoothness on low-end Android devices.
